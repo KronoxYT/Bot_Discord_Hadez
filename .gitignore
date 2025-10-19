@@ -1,0 +1,25 @@
+# Dependencias
+node_modules/
+
+# Compilado TypeScript
+dist/
+*.tsbuildinfo
+
+# Variables de entorno
+.env
+
+# Logs
+*.log
+logs/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+*.temp
